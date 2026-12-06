@@ -56,3 +56,7 @@ o destaque verde da edição original (anotado abaixo).
 ## Vídeos montados pela automação
 - 2026-12-08-planilha-x-app.mp4 — "Planilha x Contas Casa" (roteiro, texto 7). Telas: fatura-nubank-compra-apple-pay, fatura-cartao-da-casa, contas-fixas-com-vencimento.
 - 2026-12-10-antes-do-13.mp4 — "Antes de gastar o 13º" (comprometido do mês). Telas: comprometido-todo-mes, maiores-gastos-do-mes, resumo-conta-pessoal.
+
+## Músicas usadas (versões -yt)
+- 2026-12-08-planilha-x-app-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
+- 2026-12-10-antes-do-13-yt.mp4 — musicas/vibe-tracks-beat-your-competition.mp3 (20%, fade 1 s)
