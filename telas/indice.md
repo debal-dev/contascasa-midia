@@ -1,8 +1,10 @@
 # Banco de telas do Contas Casa
 
-Quadros reais da conta demo, recortados das gravações em `brutos/`.
-Telas do app: 620x1342 px (só a tela do celular, sem moldura). Algumas já trazem
-o destaque verde da edição original (anotado abaixo).
+Quadros reais da conta demo, recortados das gravações e prints em `brutos/`.
+Telas tiradas de vídeo: 620x1342 px (só a tela do celular, sem moldura); algumas já trazem
+o destaque verde da edição original (anotado abaixo). Telas tiradas de print: 1179x2257 px,
+recortadas logo abaixo da faixa vermelha "AMBIENTE DE TESTES · NÃO É O APP REAL", que
+nunca deve aparecer nos vídeos.
 
 ## Gravações já processadas
 
@@ -10,6 +12,7 @@ o destaque verde da edição original (anotado abaixo).
 |---|---|---|
 | pagou_apareceu.mp4 | 05/12/2026 | 2026-12-01-pagou-apareceu.mp4 |
 | conta_da_casa_reels.mp4 | 05/12/2026 | 2026-12-03-conta-da-casa.mp4 |
+| IMG_2088, 2091, 2092, 2093, 2095, 2096 (prints) | 06/12/2026 | (ainda não usados) |
 
 ## Telas
 
@@ -19,6 +22,17 @@ o destaque verde da edição original (anotado abaixo).
 ### fatura-cartao/
 - `fatura-nubank-compra-apple-pay.png` — aba Cartões, Novembro/26: cartões Nubank R$ 528,15, Itaú R$ 788,90, Inter R$ 797; "R$ 528,15 de R$ 5.000,00 (11%) · Ainda pode gastar R$ 4.471,85"; compra "Compact S" com etiqueta Apple Pay (destaque verde já aplicado), Padaria 18,70, Uber 32,40. Origem: pagou_apareceu.mp4, 12,5 s.
 - `fatura-cartao-da-casa.png` — conta da casa (Ana & Bruno), Cartão da casa R$ 825,30: Gás 125,00, Farmácia 87,90, Mercado do mês 612,40, "Total R$ 825,30"; botões Definir limite mensal e Adicionar compra. Origem: conta_da_casa_reels.mp4, 46,8 s.
+
+- `fatura-nubank-dezembro-parcelas.png` — aba Cartões, Dezembro/26: Nubank R$ 706,00, Santander R$ 30,00, Amex R$ 100; "R$ 706,00 de R$ 5.000,00 (14%) · Ainda pode gastar R$ 4.294,00"; parcelas que entraram sozinhas na fatura: Geladeira 3/8 R$ 240,00, Tenis 3/5 R$ 200,00 (há uma linha em branco "Tipo" sendo criada no topo da lista). Origem: IMG_2093.png.
+
+### parcelas/
+- `proximos-meses-saldo-previsto.png` — aba Parcelas, Novembro/26, "Próximos meses": saldo previsto e saldo acumulado de dez/26 a nov/27 (dez/26 R$ 2.545,22 … nov/27 acumulado R$ 34.116,64); 1ª coluna de valores cortada à esquerda. Origem: IMG_2088.png.
+- `parcelamentos-ativos-novembro.png` — Parcelamentos ativos (Item, Ainda faltam, Última): Carro R$ 29.862 (21x) ago/28, Geladeira R$ 1.440 (6x), Tenis R$ 600 (3x), Seguro cel R$ 432 (8x), Conta Celular R$ 300 (10x), GloboPlay R$ 290 (10x); Recebimentos futuros (Aluguel, Salário, Salário Ana); "Parceladas, após nov/26 R$ 62.900 · Fixas, sem fim R$ 4.300 por mês". Origem: IMG_2091.png.
+- `parcelamentos-ativos-dezembro-presente-natal.png` — Dezembro/26, Parcelamentos ativos com Onde / Parcela / Valor: Carro 16/36 R$ 1.422, Geladeira 3/8 R$ 240, Tenis 3/5 R$ 200, Seguro cel 3/10 R$ 54, **Presente Natal Nubank 1/3 R$ 140**, Conta Celular 3/12 R$ 30, GloboPlay 3/12 R$ 29; Recebimentos futuros; "Parceladas, após dez/26 R$ 61.050". Origem: IMG_2095.png.
+- `parcelas-ainda-faltam-dezembro.png` — Dezembro/26, Ainda faltam / Última: Carro R$ 28.440 (20x) ago/28, Geladeira R$ 1.200 (5x) mai/27, Tenis R$ 400 (2x) fev/27, Seguro cel R$ 378 (7x), **Presente Natal R$ 280 (2x) fev/27**, Conta Celular R$ 270 (9x), GloboPlay R$ 261 (9x). Origem: IMG_2096.png.
+
+### virada-do-mes/
+- `criar-dezembro-a-partir-de-novembro.png` — "Dezembro 2026 ainda não foi criado": botão "Criar a partir de Novembro 2026" (copia as linhas fixas, avança as parcelas, 14/36 vira 15/36, e deixa de fora as que terminaram) ou "Criar mês vazio". Origem: IMG_2092.png.
 
 ### insights/
 - `comprometido-todo-mes.png` — Insights Novembro 2026, Saúde financeira; "Comprometido todo mês: R$ 4.947,39 · 66% da receita · Sobram R$ 2.552,61 para o resto do mês"; Contas fixas (8) R$ 4.058,49 54,1%; Parcelas no cartão (3) R$ 888,90 11,9%. Origem: pagou_apareceu.mp4, 17,8 s.
@@ -46,7 +60,6 @@ o destaque verde da edição original (anotado abaixo).
 - `pagamento-aproximacao-iphone.png` — quadro inteiro (1080x1920) do iPhone pagando por aproximação na maquininha; já tem o texto "Agora é só pagar por aproximação" gravado na imagem. Trecho de vídeo útil: pagou_apareceu.mp4 de 0 a 7 s. Origem: pagou_apareceu.mp4, 4,5 s.
 
 ## Telas que ainda faltam (pedir gravação)
-- Aba Parcelas (parcelas dos próximos meses)
 - Notificação de conta a vencer no celular
 - Contas de IPVA, IPTU e material escolar na conta demo (para janeiro)
 
