@@ -13,11 +13,16 @@ nunca deve aparecer nos vídeos.
 | pagou_apareceu.mp4 | 05/12/2026 | 2026-12-01-pagou-apareceu.mp4 |
 | conta_da_casa_reels.mp4 | 05/12/2026 | 2026-12-03-conta-da-casa.mp4 |
 | IMG_2088, 2091, 2092, 2093, 2095, 2096 (prints) | 06/12/2026 | (ainda não usados) |
+| IMG_2087.png (print da notificação) | 06/12/2026 | (ainda não usado) |
 
 ## Telas
 
 ### compra-automatica/
 - `notificacao-compra-registrada.png` — tela de início do iPhone com a notificação "Compra registrada from Contas Casa · R$ 3,75 · Nubank · Compact S" (fundo desfocado). Origem: pagou_apareceu.mp4, 8,5 s.
+
+### avisos/
+- `notificacao-vencimento-agua-recorte.png` — só o cartão da notificação (1139x328): "Vencimentos: 1 hoje · from Contas Casa · Hoje: pagar Água R$ 140,00 · 💰 Dica: Cheque especial não é salário…". Origem: IMG_2087.png.
+- `notificacao-vencimento-agua-fundo-desfocado.png` — tela inteira (1179x2556) com a mesma notificação nítida e a tela de início desfocada. O print original mostra os apps e pastas pessoais do Daniel: use sempre uma destas duas versões, nunca o original de brutos/. Origem: IMG_2087.png.
 
 ### fatura-cartao/
 - `fatura-nubank-compra-apple-pay.png` — aba Cartões, Novembro/26: cartões Nubank R$ 528,15, Itaú R$ 788,90, Inter R$ 797; "R$ 528,15 de R$ 5.000,00 (11%) · Ainda pode gastar R$ 4.471,85"; compra "Compact S" com etiqueta Apple Pay (destaque verde já aplicado), Padaria 18,70, Uber 32,40. Origem: pagou_apareceu.mp4, 12,5 s.
@@ -60,7 +65,6 @@ nunca deve aparecer nos vídeos.
 - `pagamento-aproximacao-iphone.png` — quadro inteiro (1080x1920) do iPhone pagando por aproximação na maquininha; já tem o texto "Agora é só pagar por aproximação" gravado na imagem. Trecho de vídeo útil: pagou_apareceu.mp4 de 0 a 7 s. Origem: pagou_apareceu.mp4, 4,5 s.
 
 ## Telas que ainda faltam (pedir gravação)
-- Notificação de conta a vencer no celular
 - Contas de IPVA, IPTU e material escolar na conta demo (para janeiro)
 
 ## Ideias do Buffer que já viraram vídeo
