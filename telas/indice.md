@@ -8,6 +8,8 @@ nunca deve aparecer nos vídeos.
 
 ## Gravações já processadas
 
+(Revisado em 12/12/2026: nenhuma gravação nova em brutos/.)
+
 | Arquivo em brutos/ | Processado em | Usado em publicados/ |
 |---|---|---|
 | pagou_apareceu.mp4 | 05/12/2026 | 2026-12-01-pagou-apareceu.mp4 |
@@ -69,11 +71,19 @@ nunca deve aparecer nos vídeos.
 
 ## Ideias do Buffer que já viraram vídeo
 - (nenhuma até 05/12/2026; não havia ideias com a tag Produzir)
+- "Pergunta frequente: precisa dar a senha do banco? Não." (Buffer, tag Produzir) → 2026-12-17-senha-do-banco (montado em 12/12/2026)
+- Ainda na fila com a tag Produzir: "3 erros que fazem a fatura de janeiro assustar" (já dá para produzir com as telas de parcelas/; sugerida para a semana 6, que pede "Antes da fatura de janeiro chegar")
 
 ## Vídeos montados pela automação
 - 2026-12-08-planilha-x-app.mp4 — "Planilha x Contas Casa" (roteiro, texto 7). Telas: fatura-nubank-compra-apple-pay, fatura-cartao-da-casa, contas-fixas-com-vencimento.
 - 2026-12-10-antes-do-13.mp4 — "Antes de gastar o 13º" (comprometido do mês). Telas: comprometido-todo-mes, maiores-gastos-do-mes, resumo-conta-pessoal.
 
+- 2026-12-15-regra-50-30-20-ig/-yt.mp4 — "Seu salário passa no teste 50/30/20?" (semana 5 do plano). Telas: orcamento-recomendado-50-30-20, orcamento-por-grupo (2x).
+- 2026-12-17-senha-do-banco-ig/-yt.mp4 — "Precisa dar a senha do banco pra esse app? Não." (ideia Produzir). Trecho real brutos/pagou_apareceu.mp4 2,5–7 s (texto original coberto por faixa azul), notificacao-compra-registrada, fatura-nubank-compra-apple-pay.
+- 2026-12-16-linkedin-regra-50-30-20.png — arte do LinkedIn com orcamento-por-grupo.
+
 ## Músicas usadas (versões -yt)
 - 2026-12-08-planilha-x-app-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
 - 2026-12-10-antes-do-13-yt.mp4 — musicas/vibe-tracks-beat-your-competition.mp3 (20%, fade 1 s)
+- 2026-12-15-regra-50-30-20-yt.mp4 — musicas/vibe-tracks-invisible.mp3 (20%, fade 1 s)
+- 2026-12-17-senha-do-banco-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
