@@ -8,7 +8,7 @@ nunca deve aparecer nos vídeos.
 
 ## Gravações já processadas
 
-(Revisado em 12/12/2026: nenhuma gravação nova em brutos/.)
+(Revisado em 19/12/2026: processada a gravação 2026-12-12-ipva-material-escolar-janeiro.mp4.)
 
 | Arquivo em brutos/ | Processado em | Usado em publicados/ |
 |---|---|---|
@@ -16,6 +16,7 @@ nunca deve aparecer nos vídeos.
 | conta_da_casa_reels.mp4 | 05/12/2026 | 2026-12-03-conta-da-casa.mp4 |
 | IMG_2088, 2091, 2092, 2093, 2095, 2096 (prints) | 06/12/2026 | (ainda não usados) |
 | IMG_2087.png (print da notificação) | 06/12/2026 | (ainda não usado) |
+| 2026-12-12-ipva-material-escolar-janeiro.mp4 (gravação de tela da conta demo, 744x1610, 16 s) | 19/12/2026 | 2026-12-24-janeiro-no-vermelho-ig/-yt.mp4 (trecho 3–13 s, acelerado 1,6x) |
 
 ## Telas
 
@@ -39,6 +40,7 @@ nunca deve aparecer nos vídeos.
 - `parcelas-ainda-faltam-dezembro.png` — Dezembro/26, Ainda faltam / Última: Carro R$ 28.440 (20x) ago/28, Geladeira R$ 1.200 (5x) mai/27, Tenis R$ 400 (2x) fev/27, Seguro cel R$ 378 (7x), **Presente Natal R$ 280 (2x) fev/27**, Conta Celular R$ 270 (9x), GloboPlay R$ 261 (9x). Origem: IMG_2096.png.
 
 ### virada-do-mes/
+- `janeiro-2027-ainda-nao-criado.png` — (744x1610, com a faixa amarela "VERSÃO BETA" no topo) "Janeiro 2027 ainda não foi criado": botão "Criar a partir de Dezembro 2026" ou "Criar mês vazio". Origem: 2026-12-12-ipva-material-escolar-janeiro.mp4, 1 s.
 - `criar-dezembro-a-partir-de-novembro.png` — "Dezembro 2026 ainda não foi criado": botão "Criar a partir de Novembro 2026" (copia as linhas fixas, avança as parcelas, 14/36 vira 15/36, e deixa de fora as que terminaram) ou "Criar mês vazio". Origem: IMG_2092.png.
 
 ### insights/
@@ -49,11 +51,14 @@ nunca deve aparecer nos vídeos.
 - `orcamento-por-grupo.png` — Essenciais 77,3%, Lazer e desejos 5% (abaixo), Guardar e investir 17,7% (faltam R$ 172,74), com fontes. Origem: pagou_apareceu.mp4, 21,5 s.
 
 ### resumo/
+- `janeiro-saldo-negativo.png` — (744x1610) Resumo de Janeiro/27: Saldo do mês -R$ 87,39 (em vermelho), Sobra dez/26 +R$ 2.552,61, Receitas R$ 7.500,00, Despesas R$ 7.587,39, dica do dia Regra 50-30-20, Caixa do mês (A pagar (13) R$ 7.587,39). Origem: mesma gravação, 14,5 s.
 - `resumo-conta-pessoal.png` — aba Resumo, conta pessoal: Saldo do mês R$ 1.327,26 (destaque verde), receitas, despesas, caixa do mês, cartões Nubank e Itaú. Origem: conta_da_casa_reels.mp4, 9,5 s.
 - `resumo-conta-da-casa.png` — Resumo da conta da casa: Saldo do mês R$ 1.806,10, Caixa do mês, Gastos (Cartão da casa R$ 825,30, Contas fixas R$ 3.868,60), Total de gastos R$ 4.693,90. Origem: conta_da_casa_reels.mp4, 36 s.
 - `gastos-por-categoria.png` — Gastos por classificação: barra Moradia 66%, Educação 19%, Alimentação 13%; lista por categoria. Origem: conta_da_casa_reels.mp4, 41,5 s.
 
 ### contas-a-pagar/
+- `janeiro-contas-fixas-copiadas.png` — (744x1610) Contas a pagar de Janeiro/27 logo depois de criado: Todas 11, A pagar R$ 4.947,39; Celular 59,99, Academia 129,90, Internet 119,90, Água 92,30, Luz 186,40, todas Fixa. Origem: mesma gravação, 3,5 s.
+- `janeiro-ipva-e-material-escolar.png` — (744x1610) Janeiro/27 com Material escolar R$ 780,00 (venc. 25, Avulsa) e IPVA 2027 R$ 1.860,00 (venc. 15, Avulsa) no topo; Todas 13, A pagar R$ 7.587,39. Origem: mesma gravação, 12 s.
 - `contas-fixas-com-vencimento.png` — aba Contas, "Contas a pagar": filtros Todas 7 / A pagar R$ 1.223,90 / Pago; Água 92,30 (venc. 24), Internet 119,90 (25), Luz 186,40 (22), Escola 890 e Condomínio 480 marcadas como pagas. Origem: conta_da_casa_reels.mp4, 43,5 s.
 
 ### conta-da-casa/
@@ -67,12 +72,13 @@ nunca deve aparecer nos vídeos.
 - `pagamento-aproximacao-iphone.png` — quadro inteiro (1080x1920) do iPhone pagando por aproximação na maquininha; já tem o texto "Agora é só pagar por aproximação" gravado na imagem. Trecho de vídeo útil: pagou_apareceu.mp4 de 0 a 7 s. Origem: pagou_apareceu.mp4, 4,5 s.
 
 ## Telas que ainda faltam (pedir gravação)
-- Contas de IPVA, IPTU e material escolar na conta demo (para janeiro)
+- IPTU na conta demo (IPVA e material escolar já gravados em 12/12)
+- Insights com dezembro lançado (Comparação com o mês anterior e Histórico de 2 meses), depois de 01/01
 
 ## Ideias do Buffer que já viraram vídeo
 - (nenhuma até 05/12/2026; não havia ideias com a tag Produzir)
 - "Pergunta frequente: precisa dar a senha do banco? Não." (Buffer, tag Produzir) → 2026-12-17-senha-do-banco (montado em 12/12/2026)
-- Ainda na fila com a tag Produzir: "3 erros que fazem a fatura de janeiro assustar" (já dá para produzir com as telas de parcelas/; sugerida para a semana 6, que pede "Antes da fatura de janeiro chegar")
+- "3 erros que fazem a fatura de janeiro assustar" (Buffer, tag Produzir) → 2026-12-22-3-erros-fatura-janeiro (montado em 19/12/2026)
 
 ## Vídeos montados pela automação
 - 2026-12-08-planilha-x-app.mp4 — "Planilha x Contas Casa" (roteiro, texto 7). Telas: fatura-nubank-compra-apple-pay, fatura-cartao-da-casa, contas-fixas-com-vencimento.
@@ -81,9 +87,14 @@ nunca deve aparecer nos vídeos.
 - 2026-12-15-regra-50-30-20-ig/-yt.mp4 — "Seu salário passa no teste 50/30/20?" (semana 5 do plano). Telas: orcamento-recomendado-50-30-20, orcamento-por-grupo (2x).
 - 2026-12-17-senha-do-banco-ig/-yt.mp4 — "Precisa dar a senha do banco pra esse app? Não." (ideia Produzir). Trecho real brutos/pagou_apareceu.mp4 2,5–7 s (texto original coberto por faixa azul), notificacao-compra-registrada, fatura-nubank-compra-apple-pay.
 - 2026-12-16-linkedin-regra-50-30-20.png — arte do LinkedIn com orcamento-por-grupo.
+- 2026-12-22-3-erros-fatura-janeiro-ig/-yt.mp4 — "A fatura de janeiro vai te assustar? 3 erros comuns" (ideia Produzir). Telas: fatura-nubank-dezembro-parcelas (limite), parcelas-ainda-faltam-dezembro (Presente Natal 2x fev/27), fatura-cartao-da-casa (Total).
+- 2026-12-24-janeiro-no-vermelho-ig/-yt.mp4 — "Seu janeiro já começa no vermelho? IPVA + material escolar" (semana 6 do plano, "Antes da fatura de janeiro chegar"). Telas: janeiro-saldo-negativo, janeiro-2027-ainda-nao-criado, trecho real da gravação de 12/12.
+- 2026-12-23-linkedin-escada-de-reenvio.png — arte do LinkedIn (aprendizado: IA aplicada a dados), sem tela do app.
 
 ## Músicas usadas (versões -yt)
 - 2026-12-08-planilha-x-app-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
 - 2026-12-10-antes-do-13-yt.mp4 — musicas/vibe-tracks-beat-your-competition.mp3 (20%, fade 1 s)
 - 2026-12-15-regra-50-30-20-yt.mp4 — musicas/vibe-tracks-invisible.mp3 (20%, fade 1 s)
 - 2026-12-17-senha-do-banco-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
+- 2026-12-22-3-erros-fatura-janeiro-yt.mp4 — musicas/vibe-tracks-beat-your-competition.mp3 (20%, fade 1 s)
+- 2026-12-24-janeiro-no-vermelho-yt.mp4 — musicas/vibe-tracks-invisible.mp3 (20%, fade 1 s)
