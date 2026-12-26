@@ -8,7 +8,7 @@ nunca deve aparecer nos vídeos.
 
 ## Gravações já processadas
 
-(Revisado em 19/12/2026: processada a gravação 2026-12-12-ipva-material-escolar-janeiro.mp4.)
+(Revisado em 26/12/2026: nenhuma gravação nova em brutos/ desde 19/12.)
 
 | Arquivo em brutos/ | Processado em | Usado em publicados/ |
 |---|---|---|
@@ -79,6 +79,7 @@ nunca deve aparecer nos vídeos.
 - (nenhuma até 05/12/2026; não havia ideias com a tag Produzir)
 - "Pergunta frequente: precisa dar a senha do banco? Não." (Buffer, tag Produzir) → 2026-12-17-senha-do-banco (montado em 12/12/2026)
 - "3 erros que fazem a fatura de janeiro assustar" (Buffer, tag Produzir) → 2026-12-22-3-erros-fatura-janeiro (montado em 19/12/2026)
+- 26/12/2026: nenhuma ideia nova com a tag Produzir; os 2 vídeos da semana 7 seguem o roteiro.
 
 ## Vídeos montados pela automação
 - 2026-12-08-planilha-x-app.mp4 — "Planilha x Contas Casa" (roteiro, texto 7). Telas: fatura-nubank-compra-apple-pay, fatura-cartao-da-casa, contas-fixas-com-vencimento.
@@ -90,6 +91,8 @@ nunca deve aparecer nos vídeos.
 - 2026-12-22-3-erros-fatura-janeiro-ig/-yt.mp4 — "A fatura de janeiro vai te assustar? 3 erros comuns" (ideia Produzir). Telas: fatura-nubank-dezembro-parcelas (limite), parcelas-ainda-faltam-dezembro (Presente Natal 2x fev/27), fatura-cartao-da-casa (Total).
 - 2026-12-24-janeiro-no-vermelho-ig/-yt.mp4 — "Seu janeiro já começa no vermelho? IPVA + material escolar" (semana 6 do plano, "Antes da fatura de janeiro chegar"). Telas: janeiro-saldo-negativo, janeiro-2027-ainda-nao-criado, trecho real da gravação de 12/12.
 - 2026-12-23-linkedin-escada-de-reenvio.png — arte do LinkedIn (aprendizado: IA aplicada a dados), sem tela do app.
+- 2026-12-29-janeiro-comprometido-ig/-yt.mp4 — "Dia 1º de janeiro: quanto do seu mês já tem dono?" (semana 7 do plano, "Comece 2027 sabendo quanto do mês já está comprometido"). Telas: janeiro-contas-fixas-copiadas (A pagar R$ 4.947,39), comprometido-todo-mes (66% da receita), proximos-meses-saldo-previsto (jan–mar/27).
+- 2026-12-31-promessa-2027-contas-ig/-yt.mp4 — "Promessa de 2027: nenhuma conta esquecida" (semana 7, véspera do Ano-Novo; mensagem de avisos, vale para Android). Telas: notificacao-vencimento-agua-fundo-desfocado, contas-fixas-com-vencimento (coluna Venc. e depois Escola/Condomínio pagas).
 
 ## Músicas usadas (versões -yt)
 - 2026-12-08-planilha-x-app-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
@@ -98,3 +101,5 @@ nunca deve aparecer nos vídeos.
 - 2026-12-17-senha-do-banco-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
 - 2026-12-22-3-erros-fatura-janeiro-yt.mp4 — musicas/vibe-tracks-beat-your-competition.mp3 (20%, fade 1 s)
 - 2026-12-24-janeiro-no-vermelho-yt.mp4 — musicas/vibe-tracks-invisible.mp3 (20%, fade 1 s)
+- 2026-12-29-janeiro-comprometido-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
+- 2026-12-31-promessa-2027-contas-yt.mp4 — musicas/vibe-tracks-beat-your-competition.mp3 (20%, fade 1 s)
