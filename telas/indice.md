@@ -74,6 +74,7 @@ nunca deve aparecer nos vídeos.
 ## Telas que ainda faltam (pedir gravação)
 - IPTU na conta demo (IPVA e material escolar já gravados em 12/12)
 - Insights com dezembro lançado (Comparação com o mês anterior e Histórico de 2 meses), depois de 01/01
+- Exportar planilha CSV: menu → Exportar e o arquivo aberto numa planilha (ideia de 26/12)
 
 ## Ideias do Buffer que já viraram vídeo
 - (nenhuma até 05/12/2026; não havia ideias com a tag Produzir)
