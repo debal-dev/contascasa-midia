@@ -94,6 +94,7 @@ nunca deve aparecer nos vídeos.
 - 2026-12-23-linkedin-escada-de-reenvio.png — arte do LinkedIn (aprendizado: IA aplicada a dados), sem tela do app.
 - 2026-12-29-janeiro-comprometido-ig/-yt.mp4 — "Dia 1º de janeiro: quanto do seu mês já tem dono?" (semana 7 do plano, "Comece 2027 sabendo quanto do mês já está comprometido"). Telas: janeiro-contas-fixas-copiadas (A pagar R$ 4.947,39), comprometido-todo-mes (66% da receita), proximos-meses-saldo-previsto (jan–mar/27).
 - 2026-12-31-promessa-2027-contas-ig/-yt.mp4 — "Promessa de 2027: nenhuma conta esquecida" (semana 7, véspera do Ano-Novo; mensagem de avisos, vale para Android). Telas: notificacao-vencimento-agua-fundo-desfocado, contas-fixas-com-vencimento (coluna Venc. e depois Escola/Condomínio pagas).
+- 2027-01-05-mesmo-salario-ig-yt.mp4 — "Duas casas. O mesmo salário" (teste de formatos, vídeo 1). Animação 3D, sem tela do app, com a voz do Daniel e efeitos sonoros; mesma versão para Instagram e YouTube, sem música.
 
 ## Músicas usadas (versões -yt)
 - 2026-12-08-planilha-x-app-yt.mp4 — musicas/silent-partner-spring-in-my-step.mp3 (20%, fade 1 s)
